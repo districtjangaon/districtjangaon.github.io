@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.districtjangaon.samridhi",
+        "sha256_cert_fingerprints": ["74:22:E7:D9:44:2D:83:A0:40:7A:3A:2C:93:82:14:F3:CF:63:A9:0D:E2:29:4F:B2:76:5C:7A:3C:19:F9:BD:2E"]
+      }
+    }]
